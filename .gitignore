@@ -1,0 +1,9 @@
+.godot/
+.import/
+export_credentials.cfg
+/Windows/
+/Linux/
+/Web/
+__pycache__/
+.DS_Store
+Thumbs.db
